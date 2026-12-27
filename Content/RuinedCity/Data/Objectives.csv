@@ -1,0 +1,7 @@
+﻿Name,Id,Title,Hint,HordeId,TargetX_M,TargetZ_M,RadiusM,KillCount,HoldTimeS,NextId
+reach_plaza,reach_plaza,Reach Central Plaza,Push east to the plaza crater at C3.,,150,150,15,0,0,clear_tomb
+clear_tomb,clear_tomb,Clear the crater tomb,Put down the plaza horde. No survivors left standing.,HORDE_C3,150,150,25,10,0,vault_ring
+vault_ring,vault_ring,Vault the barricade ring,Cross Barricaded Street at D3. Vault low and keep moving.,,210,150,8,0,0,activate_alarm
+activate_alarm,activate_alarm,Activate the rail switch,Throw the switch at Rail Yard Control E2. It WILL ring the yard.,,270,90,5,0,0,defend_bridge
+defend_bridge,defend_bridge,Hold the canal crossing,Survive the wave at the Flooded Sewer crossing C4.,,150,210,12,0,60,exfiltrate
+exfiltrate,exfiltrate,Exfiltrate,Reach the Outskirts Blast Door at F2 and get out.,,330,90,6,0,0,

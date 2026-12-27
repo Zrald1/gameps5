@@ -1,0 +1,6 @@
+id,district,home_cx,home_cz,wander_r,count,notes
+HORDE_A4,A4,30,175,15,25,Avenue horde in front of player
+HORDE_B3,B3,90,150,20,20,Alley pack - glass-lesson choke
+HORDE_C3,C3,150,150,25,25,Dense plaza horde - mall-to-canal guard
+HORDE_D3,D3,210,150,20,15,Tripwire street pack
+HORDE_E3,E3,270,150,20,15,Rail yard pack

@@ -1,0 +1,51 @@
+id,district,kind,cx,cz,sx,sz,h,ymin,notes
+PERI_N,--,perimeter,180,-1,364,2,9,0,North edge wall
+PERI_S,--,perimeter,180,241,364,2,9,0,South edge wall
+PERI_W,--,perimeter,-1,120,2,244,9,0,West edge wall
+PERI_E,--,perimeter,361,120,2,244,9,0,East edge wall
+A4_FENCE_W,A4,fence,18,210,0.6,24,2.8,0,Depot west fence
+A4_FENCE_S,A4,fence,30,222,24,0.6,2.8,0,Depot south fence
+A4_FENCE_E,A4,fence,42,215,0.6,14,2.8,0,Depot east fence
+A4_FENCE_N,A4,fence,24,198,12,0.6,2.8,0,Depot north fence partial - gate gap east
+A4_CRATE,A4,prop,22,216,2.6,2.6,1.8,0,Depot crate
+A2_APT_BRICK,A2,building,20,81.5,11.5,10,7.2,0,Red-Brick 2F apartment
+A2_TOWER_SLATE,A2,building,40,81.5,10.5,10,10.8,0,Slate 3F tower
+A2_BAKERY,A2,building,20.5,99.5,8.5,7.2,4.1,0,Ochre bakery
+A3_CLINIC,A3,building,20,143,10.5,9.5,7.2,0,Blue-Gray 2F clinic
+A3_PAWN,A3,building,39.5,158.5,8.2,7.5,4.8,0,Olive pawn shop
+B1_GASSHOP,B1,building,81,22,11,9,4.2,0,Gas station shop
+B1_CANOPY,B1,overhead,89,36,12,10,0.55,5.2,Hazard canopy slab - no ground collision
+B1_POST_1,B1,pillar,84,32,0.6,0.6,5.2,0,Canopy post
+B1_POST_2,B1,pillar,94,32,0.6,0.6,5.2,0,Canopy post
+B1_POST_3,B1,pillar,84,40,0.6,0.6,5.2,0,Canopy post
+B1_POST_4,B1,pillar,94,40,0.6,0.6,5.2,0,Canopy post
+B1_PUMP_1,B1,prop,89,34.5,1.4,0.9,1.5,0,Gas pump
+B1_PUMP_2,B1,prop,89,37.5,1.4,0.9,1.5,0,Gas pump
+B2_GARAGE,B2,building,80,98,9.2,7.4,5.2,0,Terracotta auto garage
+C2_MALL_A,C2,building,138.5,80,12,9,8,0,Marble mall wing A
+C2_MALL_B,C2,building,161.5,80,11.2,9.4,8,0,Charcoal mall wing B
+C2_PHARMACY,C2,building,138.5,100.5,9.5,7.2,4.4,0,Sandstone pharmacy
+C2_ARCADE,C2,building,161.5,100.5,8.8,7.8,5.6,0,Teal arcade
+C2_VAULT,C2,building,150,88,7,6,4.2,0,Armory vault block
+OV_DECK,C1-D1,overhead,180,30,58,10,1.2,4.5,Overpass deck - walkable top no ground collision
+OV_PILLAR_W,C1,pillar,150,26,2.2,2.2,4.6,0,Overpass pillar
+OV_PILLAR_E,D1,pillar,210,26,2.2,2.2,4.6,0,Overpass pillar
+D2_WALL_N,D2,bunker,201,82,18,1.2,4.4,0,Bunker north wall
+D2_WALL_S,D2,bunker,201,98,18,1.2,4.4,0,Bunker south wall
+D2_WALL_W,D2,bunker,201,90,1.2,8,4.4,0,Bunker west wall - entry faces east
+D2_ROOF,D2,overhead,201,90,18,16,0.3,4.4,Bunker roof slab - no ground collision
+E2_CONTROL,E2,building,276,83,10,8.4,4.0,0,Rail control building + mast
+E3_WAREHOUSE,E3,building,280,140,13,10,5.6,0,Industrial warehouse
+E3_BOXCAR_1,E3,boxcar,262,144,4.5,11,3.8,0,Boxcar rust-red
+E3_BOXCAR_2,E3,boxcar,278,156,4.5,11,3.8,0,Boxcar blue
+F2_BLASTDOOR,F2,blastdoor,342,90,2.2,12,6.8,0,Locked until OBJ4 + siren timer
+BAR_B3_1,B3,barrier,72,138,3.8,1.0,1.35,0,Jersey barrier
+BAR_B3_2,B3,barrier,108,162,3.8,1.0,1.35,0,Jersey barrier
+BAR_C3_1,C3,barrier,135,135,3.8,1.0,1.35,0,Jersey barrier
+BAR_C3_2,C3,barrier,165,165,3.8,1.0,1.35,0,Jersey barrier
+BAR_D3_1,D3,barrier,198,144,3.8,1.0,1.35,0,Jersey barrier - paired with COV_D3
+BAR_D3_2,D3,barrier,222,159,3.8,1.0,1.35,0,Jersey barrier
+BAR_B2_1,B2,barrier,90,108,3.8,1.0,1.35,0,Jersey barrier - paired with COV_B2
+BAR_C1_1,C1,barrier,144,36,3.8,1.0,1.35,0,Jersey barrier - paired with COV_C1
+BAR_D1_1,D1,barrier,210,36,3.8,1.0,1.35,0,Jersey barrier
+BAR_E2_1,E2,barrier,252,102,3.8,1.0,1.35,0,Jersey barrier - paired with COV_E2

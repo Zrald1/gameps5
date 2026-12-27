@@ -1,0 +1,11 @@
+id,axis,center_c,width,from_c,to_c,notes
+RD_V_A,V,30,7.6,0,240,Column A avenue
+RD_V_B,V,90,7.6,0,240,Column B avenue
+RD_V_C,V,150,7.6,0,240,Column C avenue
+RD_V_D,V,210,7.6,0,240,Column D avenue
+RD_V_E,V,270,7.6,0,240,Column E avenue
+RD_V_F,V,330,7.6,0,240,Column F avenue
+RD_H_1,H,30,7.6,0,360,Row 1 street
+RD_H_2,H,90,7.6,0,360,Row 2 street
+RD_H_3,H,150,7.6,0,360,Row 3 street
+RD_H_4,H,210,7.6,0,360,Row 4 street

@@ -1,0 +1,38 @@
+# Unreal Engine generated files
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Staging/
+Build/
+WindowsNoEditor/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.vcxproj
+*.vcxproj.user
+*.vcxproj.filters
+*.xcworkspace
+*.xcodeproj
+
+# Local editor/cache state
+.vs/
+.idea/
+.vscode/
+CrashReportClient/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+*.bak
+
+# Local agent/tool configuration
+.devin/
+.claude/
+.copilot/
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini

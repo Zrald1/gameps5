@@ -1,0 +1,7 @@
+id,label,district,cx,cz,interact_r,prereq,effect
+OBJ1,OBJ 1: Power Key (B1 Gas Station),B1,79.2,31.2,4.8,none,hasKey; unlocks OBJ2 vault shutter
+OBJ2,OBJ 2: Armory Vault (C2 Mall),C2,150,97.2,4.8,OBJ1,pistol + ammo + medkits; squad armed; alarm ring 38 m
+OBJ3,OBJ 3: Gate Fuse (C4 Sewer),C4,153,206.4,4.8,OBJ2,powers D2 bunker door + E2 console
+CHECKPOINT,Checkpoint: Metro Bunker (D2),D2,210,90,6.2,OBJ3,save squad/inventory; heal 100%; aggro off in bunker; one-time D2 respawn
+OBJ4,OBJ 4: Exit Switch (E2 Control),E2,267,93.6,4.8,OBJ3,siren ring 65 m; blast door opens after 6 s; final wave
+EXIT,Exit: Blast Door (F2),F2,338,90,5.5,OBJ4+door_open,win summary (time survivors traps shots) -> Level 2 hook

@@ -1,0 +1,7 @@
+id,district,cx,cz,hx,hz,r,notes
+COV_A3,A3,43.2,159,4.5,4.5,4.5,Alley cover - HTML (0/2/0.72/0.65)
+COV_B3,B3,75,136.8,4.5,4.5,4.5,Alley cover - HTML (1/2/0.25/0.28)
+COV_B2,B2,90,106.8,4.5,4.5,4.5,At BAR_B2_1 - HTML (1/1/0.5/0.78)
+COV_C1,C1,144,34.8,4.5,4.5,4.5,At BAR_C1_1 overpass approach - HTML (2/0/0.4/0.58)
+COV_D3,D3,198,142.8,4.5,4.5,4.5,At BAR_D3_1 - HTML (3/2/0.3/0.38)
+COV_E2,E2,253.2,100.8,4.5,4.5,4.5,At BAR_E2_1 - HTML (4/1/0.22/0.68)
